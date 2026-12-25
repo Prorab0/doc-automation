@@ -1,5 +1,7 @@
+import os
 from datetime import date
 import openpyxl
+from docxtpl import DocxTemplate
 
 MIN_RATE = 31.40 # Minimum hourly rate for umowa zlecenia
 valid_workers = []
@@ -24,7 +26,7 @@ for row in sheet.iter_rows(min_row=2, values_only=True):
             "rate": rate,
         })
 
-print(f"\nВалідних працівників для генерації документів: {len(valid_workers)}")
+print(f"\nValid Workers to generate: {len(valid_workers)}")
 
 for worker in valid_workers:
     print(worker)
