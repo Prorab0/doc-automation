@@ -1,9 +1,10 @@
 # Службові файли Python
 __pycache__/
-
+.pytest_cache/
 # Локальні таблиці та згенеровані договори (щоб дані не потрапили на GitHub)
 *.xlsx
 *.ods
 *.docx
 *.pdf
+*.log
 output/

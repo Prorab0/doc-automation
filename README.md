@@ -12,7 +12,7 @@ A Python tool that reads worker data from Excel spreadsheets, validates hourly r
 - [x] **Step 1:** Basic worker data validation (`step1.py`)
 - [x] **Step 2:** Reading and filtering worker data from Excel (`openpyxl`)
 - [x] **Step 3:** Automatic `.docx` contract generation (`docxtpl`)
-- [ ] **Step 4:** Refactoring into functions and adding `pytest` tests
+- [x] **Step 4:** Refactoring into functions and adding `pytest` tests
 
 ## How to run
 1. Install dependencies:
