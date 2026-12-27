@@ -1,8 +1,17 @@
+# Згенеровані файли та логи
+output/
+incoming/
+errors.log
+
+# Реальні дані з персональними даними працівників
+workers.xlsx
+workers.ods
+*.pdf
+*.docx
+!template.docx
+
+# Секрети та кеш Python
+.env
 __pycache__/
 .pytest_cache/
-errors.log
-*.xlsx
-*.ods
-*.docx
-*.pdf
-output/
+*.pyc
