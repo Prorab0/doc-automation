@@ -9,6 +9,7 @@ workers.ods
 *.pdf
 *.docx
 !template.docx
+.~lock.*
 
 # Секрети та кеш Python
 .env
